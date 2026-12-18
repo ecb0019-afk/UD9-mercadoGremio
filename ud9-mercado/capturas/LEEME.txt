@@ -1,0 +1,7 @@
+Guarda aquí tus 6 capturas en formato PNG con los nombres:
+- paso1.png
+- paso2.png
+- paso4.png
+- paso5.png
+- paso6.png
+- paso7.png
