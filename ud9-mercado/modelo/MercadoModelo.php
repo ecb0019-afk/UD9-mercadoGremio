@@ -133,7 +133,7 @@ final class MercadoModelo
             'SELECT a.nombre, COALESCE(SUM(c.cantidad * c.precio_unitario), 0) AS gastado
                FROM aventureros a
           LEFT JOIN compras c ON c.aventurero_id = a.id
-              WHERE a.usuario <> 'admin'
+              WHERE a.usuario <> \'admin\'
            GROUP BY a.id, a.nombre
            ORDER BY gastado DESC'
         )->fetchAll();
